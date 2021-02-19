@@ -7,6 +7,6 @@ Code includes:
 - Splitfile script for creating seperate 4D niftii files for each echo time.
 - Realignment of multi-echo fMRI data. This is a SPM oriented script that estimates motion parameters on ET1 images, after which the same transformations are applied to all (in this case three) echoes.
 - VAS scoring script, to be used with Psychtoolbox and external joystick for recording responses.
-- First-level analysis script for pseudo-block pharmacological design
-- Second-level analysis script, effect of interes: condition*time interaction effect
+- SPM-oriented first-level analysis script for pseudo-block pharmacological design
+- SPM-oriented second-level analysis script, effect of interest: condition*time interaction effect
 - Processing scripts for physiolocal recording logs, based on Siemens VB input (ie .resp and .puls logs)
